@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #6A7883;
+  --foreground: #FFFFFF;
+  --primary: #FFFFFF;
+  --primary-foreground: #000000;
+  --secondary: #2E3844;
+  --secondary-foreground: #FFFFFF;
+  --muted: #2E3844;
+  --muted-foreground: #E4E7EB;
+  --accent: #2E3844;
+  --accent-foreground: #FFFFFF;
+  --destructive: #000000;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.25);
+  --input: rgba(255, 255, 255, 0.35);
+  --ring: #42BA7F;
+}
+
+@theme inline {
+  --font-sans: var(--font-aeonis), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --color-cake-bg: #2E3844;
+  --color-cake-slate: #6A7883;
+  --color-cake-surface: #000000;
+  --color-cake-studio: #E4E7EB;
+  --color-cake-white: #FFFFFF;
+  --color-cake-muted: #8F9AA2;
+  --color-cake-success: #42BA7F;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-cake-raised {
+  box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2),
+    0px 2px 2px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 5px 0px rgba(0, 0, 0, 0.12);
+}
+
+.shadow-cake-floating {
+  box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2),
+    0px 4px 5px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+}
+
+*:focus-visible {
+  outline: 2px solid #42BA7F;
+  outline-offset: 2px;
+}
